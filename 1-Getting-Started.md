@@ -35,8 +35,6 @@ To configure and prepare **ExpEngine**, follow these steps:
 Install the latest version published to PyPI via
 ```
 pip install eexp_engine
-cd exp_engine
-pip install -r requirements.txt
 ```
 
 
