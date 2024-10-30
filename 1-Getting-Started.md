@@ -19,7 +19,7 @@ To effectively manage your project files and run or debug your code, we recommen
 To configure and prepare **ExpEngine**, follow these steps:
 
 1. **Install Python:**
-   - Ensure Python is installed on your system. verify that Python is correctly installed by checking the version:
+   - Ensure Python is installed on your system. Verify that Python is correctly installed by checking the version:
      ```bash
      python --version  # or python3 --version
      
