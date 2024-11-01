@@ -6,8 +6,6 @@ This guide provides a detailed walkthrough of the example DSL sepcification.
 
 ---
 
-# Code Walkthrough
-
 We’ll go through each part of the DSL code in detail.
 ## 1. Package and Workflow Definition
 
