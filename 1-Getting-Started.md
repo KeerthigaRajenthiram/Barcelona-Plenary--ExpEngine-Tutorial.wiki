@@ -2,24 +2,24 @@
 
 In this tutorial, we will guide you step by step through the process of writing experiment specifications using our custom **Domain-Specific Language (DSL)**. You will also learn how to run these specifications on the **Experimentation Engine**. The tutorial is designed to provide you with a comprehensive understanding of how to define experiments using the DSL and leverage the Experimentation Engine to execute them efficiently.
 
-By the end of this tutorial, you will be able to:
-- Write clear and effective experiment specifications.
-- Understand key elements and syntax of the DSL.
-- Run and monitor experiments on the Experimentation Engine.
-
-Let's get started!
-
-
 ## Step 1: Set Up Your Development Environment
 
-### Use an IDE
+### 1. Clone the Repository
+
+Start by cloning the repository to access all required files and examples. This will serve as your working project throughout the tutorial.
+
+```
+git clone https://github.com/KeerthigaRajenthiram/Barcelona-Plenary--ExpEngine-Tutorial.git
+```
+
+
+
+### 2.Use an IDE
 
 To effectively manage your project files and run or debug your code, we recommend using an Integrated Development Environment (IDE). Choose your preferred IDE to get started.
 
-To configure and prepare **ExpEngine**, follow these steps:
-
 1. **Install Python:**
-   - Ensure Python is installed on your system. Verify that Python is correctly installed by checking the version:
+   - Ensure Python is installed on your system. verify that Python is correctly installed by checking the version:
      ```bash
      python --version  # or python3 --version
      
@@ -31,27 +31,30 @@ To configure and prepare **ExpEngine**, follow these steps:
      source env/bin/activate  # On Windows use `env\Scripts\activate`
      python3 -m pip install --upgrade pip setuptools wheel python-dotenv
      ```
-## Step 2: Install ExpEngine
+### 3.Install ExpEngine
 Install the latest version published to PyPI via
 ```
 pip install eexp_engine
 ```
-
+### 3. User Configuration
+Add your Proactive credentials to the ```eexp_config.py``` file.
+```
+PROACTIVE_USERNAME="###"
+PROACTIVE_PASSWORD="###"
+```
 
 
 ## Step 2: Running a  Test Example
-Create a new file called ```example.py ``` and copy the code below. 
-
+To verify that your setup is correct, run the ```example.py``` file provided in the repository:
+1. Run the example script:
 ```
-from eexp_engine import runner
-import eexp_config
-
-exp_name = 'IDEKO_main'
-runner.run(__file__, exp_name, eexp_config)
-
+python example.py
 ```
+2. Check the Output:
 
+    - You should see the workflow execution in the terminal. If the setup is correct, the output should match the expected results below:
+   
+![Description of image](images/img.png)
 
-
-
+If you see the above results, your project files are configured correctly, and you're ready to move forward.
      
