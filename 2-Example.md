@@ -169,5 +169,5 @@ space S1 of Task2_v1 {
 
 ## Conclusion
 
-Now that we have completed the code walkthrough, you should have a solid understanding of how the DSL code is structured and functions. You are encouraged to take this knowledge and apply it to the upcoming exercise. Good luck, and have fun experimenting with the workflow!
+Now that we have completed the code walkthrough, you should have a solid understanding of how the DSL code is structured and functions. You are encouraged to take this knowledge and apply it to the upcoming exercise. Good luck, and have fun experimenting with ExpEngine!
 
