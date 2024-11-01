@@ -2,6 +2,10 @@
 
 In this tutorial, you'll learn to create a custom workflow in DSL by identifying key components and replacing placeholders with values tailored to your specific project. We'll guide you through defining workflows, configuring tasks, and writing experiment specifications with exercises at each step.
 
+
+Step 1: Identifying the tasks and putting in the relevant folders. 
+
+
 ## Step 1: Drafting a Basic Workflow
 Create a new file called ```Experiment.xxp ``` in the **library-experiments** directory.
 
