@@ -54,7 +54,7 @@ python example.py
 
     - You should see the workflow execution in the terminal. If the setup is correct, the output should match the expected results below:
    
-![Description of image](images/img.png)
+![Description of image](https://raw.githubusercontent.com/KeerthigaRajenthiram/Barcelona-Plenary--ExpEngine-Tutorial/refs/heads/main/images/img.png)
 
 If you see the above results, your project files are configured correctly, and you're ready to move forward.
      
