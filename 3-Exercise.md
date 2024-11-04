@@ -115,7 +115,7 @@ experiment <EXPERIMENT_NAME> {
   }
 }
 ```
-##  Final Step: Assembling Your Expriment Specification
+##  Final Step: Assembling Your Experiment Specification
 Combine all the steps and fill in the placeholders to complete your custom DSL workflow. Do not forget to upload the impementation files. Test the experiment specification to ensure it runs correctly.
 
 Edit the exp_name as **Experiment** in the ```example.py```
