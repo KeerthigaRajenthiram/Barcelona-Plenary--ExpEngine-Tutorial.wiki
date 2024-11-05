@@ -37,7 +37,7 @@ Install the latest version published to PyPI via
 ```
 pip install eexp_engine
 ```
-### 3. User Configuration
+### 4. User Configuration
 Add your Proactive credentials to the ```eexp_config.py``` file. Contact Activeeon if you do not have credentials.
 ```
 PROACTIVE_USERNAME="###"
