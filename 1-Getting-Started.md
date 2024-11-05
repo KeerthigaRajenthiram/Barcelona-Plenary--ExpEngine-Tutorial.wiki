@@ -25,7 +25,7 @@ To effectively manage your project files and run or debug your code, we recommen
      
      ```
 2. **Install Java (for Proactive integration)​:**
-   - Ensure Java 13.0.2 is installed on your system. verify that you have the required version of Java installed:
+   - Ensure Java 13.0.2 is installed on your system. Verify that you have the required version of Java installed:
      ```bash
      java --version
      
