@@ -115,13 +115,13 @@ define metric recall;
 Variants allow for alternative task implementations within the same workflow structure.
 
 ```
-workflow Task2_v1 from Example_main {
+workflow FDW1 from Example_main {
   configure task Task2 {
     implementation "Example/Task2_v1";
   }
 }
 
-workflow Task2_v2 from Example_main {
+workflow FDW2 from Example_main {
   configure task Task2 {
     implementation "Example/Task2_v2";
   }
