@@ -31,18 +31,24 @@ To effectively manage your project files and run or debug your code, we recommen
      source env/bin/activate  # On Windows use `env\Scripts\activate`
      python3 -m pip install --upgrade pip setuptools wheel python-dotenv
      ```
+
 ### 3.Install ExpEngine
 Install the latest version published to PyPI via
 ```
 pip install eexp_engine
 ```
 ### 3. User Configuration
-Add your Proactive credentials to the ```eexp_config.py``` file.
+Add your Proactive credentials to the ```eexp_config.py``` file. Contact Activeeon if you do not have credentials.
 ```
 PROACTIVE_USERNAME="###"
 PROACTIVE_PASSWORD="###"
 ```
 
+Add your access token for Postman. Contact CUNI to obtain your token. For this tutorial, we’ve provided a temporary token for you to use.
+```
+DATA_ABSTRACTION_BASE_URL = "https://api.expvis.smartarch.cz/api"
+DATA_ABSTRACTION_ACCESS_TOKEN = '###'
+```
 
 ## Step 2: Running a  Test Example
 To verify that your setup is correct, run the ```example.py``` file provided in the repository:
