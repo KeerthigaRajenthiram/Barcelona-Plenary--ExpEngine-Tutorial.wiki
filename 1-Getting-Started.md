@@ -24,7 +24,13 @@ To effectively manage your project files and run or debug your code, we recommen
      python --version  # or python3 --version
      
      ```
-2. **Create a virtual environment:**
+2. **Install Java (for Proactive integration)​:**
+   - Ensure Java 13.0.2 is installed on your system. verify that you have the required version of Java installed:
+     ```bash
+     java --version
+     
+     ```
+3. **Create a virtual environment:**
    - Set up a Python virtual environment for the ExpEngine to manage dependencies.
      ```bash
      python -m venv env
