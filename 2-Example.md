@@ -104,9 +104,16 @@ Next, you can define the data. In this example, `Task1` receives `InputData` as 
 Define metrics to evaluate workflow performance. These metrics will be used to assess the workflow’s results.
 
 ```
-define metric accuracy;
-define metric loss;
-define metric recall;
+task Task6 {
+
+      define metric example_accuracy {
+        semanticType accuracy;
+        kind single-value;
+        type double;
+    }
+
+    implementation "Example/Task6/task.py";
+}
 ```
 
 
