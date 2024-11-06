@@ -120,7 +120,7 @@ task Task6 {
 ```
 
 
-## 7. Workflow Variants
+## 7. Workflow Variants (Fully determined workflows)
 Variants allow for alternative task implementations within the same workflow structure.
 
 ```
