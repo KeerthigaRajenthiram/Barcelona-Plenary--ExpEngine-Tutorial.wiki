@@ -101,8 +101,11 @@ Next, you can define the data. In this example, `Task1` receives `InputData` as 
 
 
 ## 6. Metrics
-Define metrics to evaluate workflow performance. These metrics will be used to assess the workflow’s results.
+Define metrics to evaluate workflow performance. These metrics will be used to assess the workflow’s results. Define metrics within the task that generates them.
 
+```
+`Task6.xxp`
+```
 ```
 task Task6 {
 
@@ -115,7 +118,6 @@ task Task6 {
     implementation "Example/Task6/task.py";
 }
 ```
-
 
 
 ## 7. Workflow Variants
