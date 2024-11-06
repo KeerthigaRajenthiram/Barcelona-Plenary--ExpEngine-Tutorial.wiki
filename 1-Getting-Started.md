@@ -65,11 +65,21 @@ To verify that your setup is correct, run the ```example.py``` file provided in 
 ```
 python example.py
 ```
-2. Check the Output:
+2. Check the Output: If the setup is correct, the output should match the expected results below:
 
-    - You should see the workflow execution in the terminal. If the setup is correct, the output should match the expected results below:
+    - In the terminal: You should see the workflow execution in the terminal. 
    
-![Description of image](https://raw.githubusercontent.com/KeerthigaRajenthiram/Barcelona-Plenary--ExpEngine-Tutorial/refs/heads/main/images/img.png)
+![Description of image](https://raw.githubusercontent.com/KeerthigaRajenthiram/Barcelona-Plenary--ExpEngine-Tutorial/refs/heads/main/images/img_1.png)
+
+   - On try.activeeon.com
+
+   ![Description of image](https://raw.githubusercontent.com/KeerthigaRajenthiram/Barcelona-Plenary--ExpEngine-Tutorial/refs/heads/main/images/img_2.png)
+
+    - On Postman
+   
+![Description of image](https://raw.githubusercontent.com/KeerthigaRajenthiram/Barcelona-Plenary--ExpEngine-Tutorial/refs/heads/main/images/img_3.png)
+
+
 
 If you see the above results, your project files are configured correctly, and you're ready to move forward.
      
