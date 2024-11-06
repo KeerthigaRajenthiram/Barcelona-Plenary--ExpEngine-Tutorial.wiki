@@ -44,12 +44,13 @@ Install the latest version published to PyPI via
 pip install eexp_engine
 ```
 ### 4. User Configuration
+1. Proactive (for experiment execution)
 Add your Proactive credentials to the ```eexp_config.py``` file. Contact Activeeon if you do not have credentials.
 ```
 PROACTIVE_USERNAME="###"
 PROACTIVE_PASSWORD="###"
 ```
-
+2. Postman (for data abstraction layer)
 Add your access token for Postman. Contact CUNI to obtain your token. For this tutorial, we’ve provided a temporary token for you to use.
 ```
 DATA_ABSTRACTION_BASE_URL = "https://api.expvis.smartarch.cz/api"
