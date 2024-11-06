@@ -67,15 +67,15 @@ python example.py
 ```
 2. Check the Output: If the setup is correct, the output should match the expected results below:
 
-    - In the terminal: You should see the workflow execution in the terminal. 
+* In the terminal
    
 ![Description of image](https://raw.githubusercontent.com/KeerthigaRajenthiram/Barcelona-Plenary--ExpEngine-Tutorial/refs/heads/main/images/img_1.png)
 
-   - On try.activeeon.com
+* On try.activeeon.com
 
    ![Description of image](https://raw.githubusercontent.com/KeerthigaRajenthiram/Barcelona-Plenary--ExpEngine-Tutorial/refs/heads/main/images/img_2.png)
 
-    - On Postman
+* On Postman
    
 ![Description of image](https://raw.githubusercontent.com/KeerthigaRajenthiram/Barcelona-Plenary--ExpEngine-Tutorial/refs/heads/main/images/img_3.png)
 
